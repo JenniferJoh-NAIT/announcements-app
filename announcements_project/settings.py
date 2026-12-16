@@ -156,7 +156,7 @@ if not DEBUG:
 			"BACKEND": "django.core.files.storages.FileSystemStorage",
         },
         "staticfiles": {
-			"BACKEND": (" whitenoise.storage.CompressedStaticFilesStorage")
+			"BACKEND": ("whitenoise.storage.CompressedStaticFilesStorage")
         }
     }
 
